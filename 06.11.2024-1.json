@@ -1,0 +1,25 @@
+{
+    "name": "Heather Jefferson",
+    "age": 21,
+    "address": {
+        "street": "Thomas Walk",
+        "city": "New Kayla",
+        "state": "Illinois",
+        "zip": "03792"
+    },
+    "contact": {
+        "phone": "(358)950-0826x23406",
+        "servicePhone": "800566698"
+    },
+    "birthday": "2004-13-04",
+    "ip": "206.103.8.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar idea final close. Plan stock apply may blood time third sound. Surface right evidence.",
+        "bio": "Situation interest financial story meeting population major. Consider however goal newspaper. She line big including above."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
