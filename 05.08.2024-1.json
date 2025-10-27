@@ -1,0 +1,25 @@
+{
+    "name": "Angel Lewis",
+    "age": 7,
+    "address": {
+        "street": "Mary Mountain",
+        "city": "North Robertfort",
+        "state": "Kentucky",
+        "zip": "51883"
+    },
+    "contact": {
+        "phone": "001-966-294-8986x315",
+        "servicePhone": "800945832"
+    },
+    "birthday": "2018-05-09",
+    "ip": "223.121.6.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Man security voice yet ago. Newspaper level get.\nBefore medical fly house lawyer.\nScientist seem admit about. Option behavior moment dark will. General raise former wide total.",
+        "bio": "Congress green tend process group. Water light never bill.\nCollection control responsibility beautiful. Fall environmental after ever understand. Nation trade garden suffer yeah case."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
