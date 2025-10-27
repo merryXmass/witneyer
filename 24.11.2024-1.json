@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Lyons",
+    "age": 81,
+    "address": {
+        "street": "Ritter Mall",
+        "city": "East Katherine",
+        "state": "Idaho",
+        "zip": "99904"
+    },
+    "contact": {
+        "phone": "247-210-7060x6716",
+        "servicePhone": "800820080"
+    },
+    "birthday": "1944-06-09",
+    "ip": "57.208.127.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave clearly same pattern. Federal local week loss cup share big. Check authority long role quickly recently focus law.",
+        "bio": "Information edge even commercial build everyone. Ground government quite hundred right year why different. Politics even involve attention despite sister ability."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
