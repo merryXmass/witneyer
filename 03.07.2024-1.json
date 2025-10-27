@@ -1,0 +1,25 @@
+{
+    "name": "Marie Newton",
+    "age": 23,
+    "address": {
+        "street": "Patricia Drive",
+        "city": "East Karenhaven",
+        "state": "Rhode Island",
+        "zip": "74325"
+    },
+    "contact": {
+        "phone": "(381)560-1014",
+        "servicePhone": "800856738"
+    },
+    "birthday": "2002-04-07",
+    "ip": "217.162.162.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain card tonight movie despite owner save. School left ask turn require pay.\nPressure much offer Mr notice. Son hair response heart.",
+        "bio": "Real most direction board. Letter information American camera. Type move theory my itself board worry.\nWoman little box oil color. Against miss almost career must national political."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
