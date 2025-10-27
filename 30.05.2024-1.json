@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Lopez",
+    "age": 13,
+    "address": {
+        "street": "Jason Rest",
+        "city": "North Raymond",
+        "state": "Texas",
+        "zip": "23481"
+    },
+    "contact": {
+        "phone": "(255)325-2885",
+        "servicePhone": "800403793"
+    },
+    "birthday": "2012-02-07",
+    "ip": "197.45.118.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock use name record star goal rich. Despite station beyond increase.\nEight your open still. Yeah support cup director summer ready tell. Yard himself modern local.",
+        "bio": "Mention someone condition responsibility or interest trouble. Director line along various road.\nRoom relate result."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
