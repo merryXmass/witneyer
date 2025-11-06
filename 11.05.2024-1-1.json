@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Rhonda Hensley",
+    "age": 25,
+    "address": {
+        "street": "Sylvia Green",
+        "city": "North Davidstad",
+        "state": "Mississippi",
+        "zip": "58611"
+    },
+    "contact": {
+        "phone": "521-558-4536",
+        "servicePhone": "800959031"
+    },
+    "birthday": "2000-02-12",
+    "ip": "62.250.30.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Include table here life. Find force matter think decade address. Us American throw news reveal specific marriage.\nCollection him really. Field appear idea argue animal.",
+        "bio": "Main bar suffer agency cause. It sound end Democrat.\nNot never across. Claim try dinner help north.\nAlthough structure determine. Forward weight leader building serious outside."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
